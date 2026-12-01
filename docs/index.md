@@ -2,37 +2,43 @@
 
 **Explore harmony. Build progressions. Arrange songs. Play them on your instrument.**
 
-Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circle of Fifths-based harmony wheel helps you explore relationships between chords. Build your own progressions, organize song sections, see instrument voicings, and export readable charts and PDF song packs.
+Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circle of Fifths-based Harmony Wheel helps you explore chord relationships, build and validate progressions, organize song sections, preview instrument voicings, and export chord charts and PDF song packs.
 
-The app is intended to complement a real instrument. It does not need to replace a piano, guitar, mandolin, ukulele, or banjo.
+!!! info "Version 1.2 — Available Now"
+    Version 1.2 adds **full-song transposition** and **contextual songwriting guidance**. Version 1.2 is now live on the App Store. Update Harmony Calipers to explore these new features.
 
 ## Start here
 
-- [Quick Start](quick-start.md) — go from a suggested progression to your first song section.
-- [Harmony Wheel](guides/harmony-wheel.md) — understand caliper relationships and wheel paths.
+- [Quick Start](quick-start.md) — choose or enter a progression, validate, add a section, and save.
+- [Harmony Wheel](guides/harmony-wheel.md) — explore the Circle of Fifths, calipers, and relationship overlays.
 - [Progressions](guides/progressions.md) — customize and validate chord ideas.
-- [Song Builder](guides/song-builder.md) — create and reorder sections.
+- [Song Builder](guides/song-builder.md) — arrange sections, save songs, and use full-song transposition in 1.2.
 - [Instrument Charts](guides/instrument-charts.md) — keyboard, staff, and fretted diagrams.
-- [Exports](guides/exports.md) — image and PDF workflows.
+- [Exports](guides/exports.md) — export chord charts and PDF song packs.
+- [Release Notes](release-notes.md) — changes by version.
 
 ## What you can do
 
-**Explore:** choose a tonal center, relationship overlay, and suggested harmonic progression.
+**Explore:** select a tonal center, harmonic relationship overlay, and suggested progression.
 
-**Customize:** edit chord names and review Roman-numeral analysis before using a progression.
+**Customize:** enter chords once and validate them against the selected key, with Roman-numeral analysis.
 
-**Arrange:** collect Verse, Chorus, Bridge, Intro, Interlude, Break, and Outro sections into a song form.
+**Arrange:** build a song from Verse, Chorus, Bridge, Intro, Interlude, Break, and Outro sections.
 
-**Play:** inspect chord charts on Piano, Guitar, Mandolin, Mandola, Banjo, Ukulele, or Baritone Ukulele.
+**Transpose (1.2):** preview a different key across *every* song section while preserving chord qualities and relative key changes; save a new version or confirm replacement of the original.
 
-**Share:** create modern or traditional progression sheets, section sheets, and full-song PDF packs.
+**Find your next step (1.2):** use **Start creating → Show me where** to navigate to and briefly highlight the next suggested action. Guidance is optional and can be reopened from Help / About.
 
-## A note about musical interpretation
+**Play:** inspect chords on Piano, Guitar, Mandolin, Mandola, Banjo, Ukulele, or Baritone Ukulele.
 
-Roman numerals describe harmonic roles within a tonal context; the wheel's visual distance is a different kind of relationship. Suggestions are starting points for your musical judgment. For uncertainty, consult [Harmony Concepts](reference/harmony-concepts.md).
+**Share:** export progressions, section sheets, and full-song PDF packs.
+
+## Musical interpretation
+
+Roman numerals describe chord functions in a tonal context; distances on the wheel show another type of relationship. Suggestions are starting points for your musical judgment. See [Harmony Concepts](reference/harmony-concepts.md).
 
 ## Screenshots
 
-Real product screenshots will be added after a visual and musical accuracy review. No reconstructed interface images are used here.
+Real product screenshots will be added after visual and musical accuracy review. No reconstructed interface images are used here.
 
 For assistance, visit [Support](support.md) or [Troubleshooting](troubleshooting.md).

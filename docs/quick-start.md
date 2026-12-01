@@ -1,35 +1,42 @@
 # Quick Start
 
-This walkthrough begins with a four-chord progression and ends with a saved song section.
+Build your first progression and save it as a song section. **Version 1.2** also provides optional guidance to help you find each action.
+
+!!! info "Version availability"
+    The **Start creating** guide and whole-song transposition are new in version 1.2, now available on the App Store.
 
 ## 1. Choose a tonal center
 
-Open Harmony Calipers and select **C Major**. The **Harmony Wheel** shows how major and relative-minor areas connect around the Circle of Fifths. Explore a relationship overlay if you want a different lens on the same tonal center.
+Open Harmony Calipers and choose **C Major** on the Harmony Wheel. The wheel shows relationships between major keys and their relative minors. Select an overlay to explore another harmonic relationship.
 
-## 2. Select a suggestion
+## 2. Choose or create a progression
 
-Scroll to **Suggested Progressions** and choose a card. For a familiar example, look for a progression such as **C → G → Am → F** (*I → V → vi → IV* in C major).
+Browse **Suggested Progressions**, or locate **Custom Progression** and enter your own chords. For example, paste `C -> G -> Am -> F` in the progression text field. You do **not** need to type those chords into the individual chord boxes as well; tapping **Validate** parses the pasted progression into chord fields.
 
-The selected card is highlighted. Use **View on Wheel** to return to the wheel and examine its path. The selected progression title near the wheel can take you back to its card.
+A suggested progression can also be copied into Custom Progression with **Edit as Custom**.
 
-## 3. Edit as Custom
+## 3. Validate the progression
 
-Choose **Edit as Custom**. Give the progression a title and change chords if desired. Run **Validate** to review the harmonic explanation and Roman numerals. A color-based progression should not automatically be treated as a functional cadence; see [Harmony Concepts](reference/harmony-concepts.md).
+Tap **Validate**. Review the chord names, harmonic explanation, and Roman numerals (for the example: **I → V → vi → IV** in C major).
 
 ## 4. Add a song section
 
-Choose a section type, such as **Verse**, and select **Add Section to Song**. Open **Song Builder** to edit the section title, add another progression for a **Chorus**, and reorder the sections.
+Choose **Verse**, **Chorus**, or another section type in the **Add to song as** selector, then choose **Add as Verse** or **Add Section** as shown in your layout. Confirm the new section appears in **Your Song / Song Builder**. You can repeat this with other progressions, including sections that use different tonal centers.
 
-## 5. Preview instrument charts
+## 5. Save your song
 
-In **Instrument View**, choose **Piano** or a supported fretted instrument. Piano provides **Keyboard**, **Staff**, and **Both** views. Step through the progression to inspect each chord.
+Give the song a descriptive title and select **Save Song Set**. Find it later under **Saved Song Sets**.
 
-## 6. Save and export
+## 6. Explore and export
 
-Save the song set. Use the available **Export** actions to create a chart image or a full-song PDF pack. When Piano **Both** charts cannot fit on one page, the export may continue across additional pages rather than omitting the remaining chords.
+Select **Use in Instrument View** on a song section to navigate to its instrument charts. Choose **Piano** or a fretted instrument. Piano offers **Keyboard**, **Staff**, and **Both**. Use the export actions to create an instrument sheet or PDF song pack.
 
-## Tips
+## Version 1.2: Let Harmony Calipers show you where
 
-- Revisit the original progression by selecting its name.
-- Use [Saved Progressions](guides/progressions.md) to reuse harmonic ideas.
-- Use [Song Builder](guides/song-builder.md) to organize multiple sections into a complete song.
+The **Start creating** guidance offers a **Show me where** button. It scrolls to the relevant control and briefly highlights it. As you validate, add, and save, the guidance changes to match your next step. If you've loaded a saved song and want to keep composing, choose **Add another section** rather than **Use in Instrument View**.
+
+The guidance is optional: select **Hide** to dismiss it, or reopen it from **Help / About**.
+
+## Version 1.2: Transpose the whole song
+
+With at least one song section, select **Transpose Song** in Song Builder. Choose a destination key on the transposition wheel, compare each original and transposed section, then choose **Save as New Song**, **Update Original Song** (requires confirmation), or **Cancel**. See the [Song Builder guide](guides/song-builder.md) for detailed limitations.
