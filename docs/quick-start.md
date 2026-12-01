@@ -3,7 +3,7 @@
 Build your first progression and save it as a song section. **Version 1.2** also provides optional guidance to help you find each action.
 
 !!! info "Version availability"
-    The **Start creating** guide and whole-song transposition are new in version 1.2, currently awaiting App Store approval.
+    The **Start creating** guide and whole-song transposition are new in version 1.2, now available on the App Store.
 
 ## 1. Choose a tonal center
 

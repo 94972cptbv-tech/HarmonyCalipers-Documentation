@@ -2,8 +2,8 @@
 
 **Song Builder** organizes chord progressions into songs. You can work with independent verses, choruses, bridges, and other sections, each with its own tonal center.
 
-!!! info "Version 1.2 — awaiting App Store approval"
-    Full-song transposition, automatic song-loading synchronization, and guided navigation are new to 1.2. They become available after the update is approved and released.
+!!! info "Version 1.2 — Available Now"
+    Full-song transposition, automatic song-loading synchronization, and guided navigation are new to 1.2. They are available now in Harmony Calipers 1.2.
 
 ## Create an arrangement
 

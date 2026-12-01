@@ -1,10 +1,10 @@
 # Release Notes
 
-This page distinguishes released versions from updates still awaiting App Store approval.
+This page documents released versions of Harmony Calipers.
 
-## Version 1.2 — submitted for review
+## Version 1.2 — December 2026
 
-**Version 1.2 is awaiting App Store approval.** The features below are included in the submitted update, but may not be available in the currently installed App Store version.
+**Harmony Calipers 1.2 is now available on the App Store.** Update to version 1.2 to use the features described below.
 
 ### Full-song transposition
 

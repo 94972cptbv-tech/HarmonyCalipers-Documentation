@@ -4,8 +4,8 @@
 
 Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circle of Fifths-based Harmony Wheel helps you explore chord relationships, build and validate progressions, organize song sections, preview instrument voicings, and export chord charts and PDF song packs.
 
-!!! info "Version 1.2 — awaiting App Store approval"
-    Version 1.2 adds **full-song transposition** and **contextual songwriting guidance**. The update has been submitted for review; its new features will be available when Apple approves and releases version 1.2. Until then, continue using the features supported by your installed version.
+!!! info "Version 1.2 — Available Now"
+    Version 1.2 adds **full-song transposition** and **contextual songwriting guidance**. Version 1.2 is now live on the App Store. Update Harmony Calipers to explore these new features.
 
 ## Start here
 
