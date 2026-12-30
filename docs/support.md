@@ -7,6 +7,7 @@ Harmony Calipers is designed for musicians working with real instruments. Use th
 - [Progressions](guides/progressions.md)
 - [Song Builder](guides/song-builder.md)
 - [Instrument Charts](guides/instrument-charts.md)
+- [Guitar tuning explorer and printable capo chart](guides/open-tunings.md)
 - [Exports](guides/exports.md)
 - [FAQ and Troubleshooting](troubleshooting.md)
 

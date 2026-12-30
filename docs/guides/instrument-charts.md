@@ -27,6 +27,8 @@ Supported views include:
 
 The correct chord shape depends on **instrument tuning**. The same fret pattern can produce different notes on mandolin and mandola, or standard and baritone ukulele. Never assume diagrams are interchangeable.
 
+[Find open guitar tunings and capo positions for all 12 major chords](open-tunings.md) or [print the chart (PDF)](Open-Tunings-C-to-B.pdf).
+
 ## Reading fretted charts
 
 An **X** marks a muted string, **O** an open string, and a filled dot a fretted position. A label such as **3fr** indicates the diagram begins above the first fret. Confirm the string labels and sounding chord before playing unfamiliar shapes.

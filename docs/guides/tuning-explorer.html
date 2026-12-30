@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuning explorer · Harmony Calipers</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101419;color:#f5f8f9;font:16px/1.5 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:4vw 18px 42px}
+a{color:#68ebd6}header{color:#52dfcd;letter-spacing:.16em;font-size:13px;font-weight:700}h1{font-size:clamp(32px,6vw,48px);letter-spacing:-.04em;margin:15px 0 0}p{color:#bbc9d0;margin:6px 0 18px}
+section{background:#1d252e;border:1px solid #32414d;border-radius:18px;padding:clamp(14px,3vw,24px);margin:20px 0}
+.controls{display:grid;grid-template-columns:1.3fr 1.5fr 1fr;gap:14px}label{font-size:14px;color:#dbe4ea;font-weight:600}
+select,button{font:inherit;border:1px solid #50606a;border-radius:10px;color:white;background:#2b3641;padding:11px;cursor:pointer}select{display:block;width:100%;margin-top:6px;font-size:16px}button:hover,button:focus-visible{border-color:#52dfcd}button{font-size:14px}
+#chord{color:#5ae3d0;margin:23px 0 2px;font-size:30px}h2{font-size:21px;margin:24px 0 7px}.notes{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:6px 0 15px}.notes span{background:#122025;color:#91efe3;padding:10px 0;text-align:center;border-radius:8px;font-size:clamp(17px,3vw,24px);font-weight:650}small{color:#b6c6ce;font-size:14px}sub{font-size:12px;margin-left:1px}
+#status{border-left:3px solid #edc36b;padding-left:12px;font-size:14px;margin:14px 0 0}#choices{display:flex;gap:8px;flex-wrap:wrap}
+#keys{display:flex;gap:14px;align-items:center}#key{width:108px;margin:0}strong{color:#fff}
+@media(max-width:580px){.controls{grid-template-columns:1.5fr 1fr}.controls label:first-child{grid-column:1/-1}button{width:100%}main{padding-top:24px}}
+</style></head>
+<body><main>
+<header>HARMONY CALIPERS &nbsp; / &nbsp; GUITAR</header><p><a href="open-tunings/">Back to the guide</a> &nbsp; · &nbsp; <a href="Open-Tunings-C-to-B.pdf">Print the full chart (PDF)</a></p>
+<h1>Tuning explorer</h1>
+<p>Choose a starting tuning, lower all six strings together, then add a capo.</p>
+<section>
+<div class="controls">
+<label>Starting tuning<select id="preset"></select></label>
+<label>Lower every string<select id="down"><option value="0">No change</option><option value="1">Half step</option><option value="2" selected>Whole step</option></select></label>
+<label>Capo fret<select id="capo"></select></label>
+</div>
+<div aria-live="polite">
+<h2 id="chord"></h2><p id="description"></p>
+<small>Tune the guitar before applying the capo · Low to high</small><div class="notes" id="physical"></div>
+<small>Sounding open strings with your setup · Low to high</small><div class="notes" id="sound"></div>
+<p id="status"></p>
+</div></section>
+<h2>Find an open major chord</h2>
+<p>Pick a chord, then try a setup below. Each option uses the lowest matching capo fret for that tuning.</p>
+<div id="keys"><label for="key">Sounding chord</label><select id="key"></select></div>
+<h3 id="result"></h3><div id="choices"></div>
+<h2>Two ways to tune to open C</h2>
+<p><strong>C G C E G C</strong> comes from lowering Open D a whole step. Another common tuning, <strong>C G C G C E</strong>, puts different notes on the top three strings. Both sound C major. They need different fingerings.</p>
+<p>Lowering all strings preserves intervals. A capo raises every string one semitone per fret. The small numbers show octaves. This page is a support calculator, and changing it leaves your saved songs untouched.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const presets=[
+ ['Standard',[40,45,50,55,59,64]],['Drop D',[38,45,50,55,59,64]],
+ ['DADGAD',[38,45,50,55,57,62]],['Open G',[38,43,50,55,59,62]],
+ ['Open D',[38,45,50,54,57,62]],['Half-Step Down',[39,44,49,54,58,63]]];
+const keys='C D♭ D E♭ E F F♯ G A♭ A B♭ B'.split(' ');
+const scale=[0,2,4,5,7,9,11];
+function spelling(root,degree){
+ const letter='CDEFGAB'.indexOf(keys[root][0]), i=(letter+degree)%7;
+ const diff=(root+scale[degree]-scale[i]+12)%12;
+ return 'CDEFGAB'[i]+(diff===1?'♯':diff===11?'♭':'');
+}
+function notes(p,d,c){return presets[p][1].map(n=>n-d+c)}
+function name(p,d,c){
+ const a=notes(p,d,c),r=a[p===3?1:0]%12;
+ if(p===3||p===4)return keys[r]+' major'+(p===3?' / '+spelling(r,4)+' bass':'');
+ return p===2?keys[r]+'sus4':'Fretted shapes needed for a major triad';
+}
+function draw(id,p,d,c){
+ const a=notes(p,d,c),r=a[p===3?1:0]%12;
+ const degrees=p===3?[4,0,4,0,2,4]:p===4?[0,4,0,2,4,0]:p===2?[0,4,0,3,4,0]:null;
+ $(id).innerHTML=a.map((n,i)=>{
+  const tone=degrees?spelling(r,degrees[i]):(p===5&&d===0&&c===0?['E♭','A♭','D♭','G♭','B♭','E♭'][i]:keys[n%12]);
+  return '<span>'+tone+'<sub>'+(Math.floor(n/12)-1)+'</sub></span>';
+ }).join('');
+}
+function render(){
+ const p=+$('preset').value,d=+$('down').value,c=+$('capo').value;
+ $('chord').textContent=name(p,d,c);
+ $('description').textContent=p===3?'Mute string 6 to put the root in the bass.':p===4?'Strum all six strings for a major chord with the root in the bass.':p===2?'This suspended chord has a fourth in place of the third.':'Choose shapes for the chords in your song.';
+ draw('physical',p,d,0);draw('sound',p,d,c);
+ $('status').textContent='Use these notes on your guitar. Available app presets depend on your version.';
+}
+function find(){
+ const k=+$('key').value,rows=[];
+ for(const p of [4,3])for(let d=0;d<=2;d++)rows.push([p,d,(k-(p===4?2:7)+d+12)%12]);
+ $('choices').replaceChildren();$('result').textContent=keys[k]+' major · six options';
+ for(const [p,d,c] of rows.sort((a,b)=>a[2]-b[2])){
+  const btn=document.createElement('button');
+  btn.textContent=presets[p][0]+['',' down ½ step',' down 1 step'][d]+(c?' · Capo '+c:' · No capo');
+  btn.onclick=()=>{ $('preset').value=p;$('down').value=d;$('capo').value=c;render();$('preset').focus(); };
+  $('choices').append(btn);
+ }
+}
+presets.forEach(([s],i)=>$('preset').add(new Option(s,i)));
+keys.forEach((s,i)=>$('key').add(new Option(s,i)));
+for(let i=0;i<=12;i++)$('capo').add(new Option(i||'None',i));
+$('preset').value=4;
+for(const id of ['preset','down','capo'])$(id).onchange=render;
+$('key').onchange=find;render();find();
+</script></body></html>

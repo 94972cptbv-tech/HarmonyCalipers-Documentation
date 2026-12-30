@@ -14,6 +14,7 @@ Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circ
 - [Progressions](guides/progressions.md) — customize and validate chord ideas.
 - [Song Builder](guides/song-builder.md) — arrange sections, save songs, and use full-song transposition in 1.2.
 - [Instrument Charts](guides/instrument-charts.md) — keyboard, staff, and fretted diagrams.
+- [Open Guitar Tunings](guides/open-tunings.md) — explore capo positions and print a C-to-B chart.
 - [Exports](guides/exports.md) — export chord charts and PDF song packs.
 - [Release Notes](release-notes.md) — changes by version.
 
