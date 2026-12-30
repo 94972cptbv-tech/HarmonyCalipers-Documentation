@@ -1,5 +1,7 @@
 # Support
 
+**Guitar in 1.3** · [Get started](guitar/start.md) · [Fix a search or transposition](guitar/help.md) · [Print your charts](guitar/charts.md)
+
 Harmony Calipers is designed for musicians working with real instruments. Use these guides for the most common workflows:
 
 - [Quick Start](quick-start.md)

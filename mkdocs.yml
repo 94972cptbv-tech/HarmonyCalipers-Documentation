@@ -53,8 +53,19 @@ nav:
       - Suggested and Custom Progressions: guides/progressions.md
       - Song Builder: guides/song-builder.md
       - Piano and Fretted Instrument Charts: guides/instrument-charts.md
-      - Open Guitar Tunings from C to B: guides/open-tunings.md
       - Exporting Images and PDF Song Packs: guides/exports.md
+  - Guitar (1.3):
+      - Getting Started: guitar/start.md
+      - Choose and Save Shapes: guitar/shapes.md
+      - Explore Voicings and CAGED: guitar/explore.md
+      - Tunings and Capos: guitar/tunings.md
+      - Open Tunings from C to B: guides/open-tunings.md
+      - Slash Chords and Inversions: guitar/bass.md
+      - Optimize Finger Movement: guitar/movement.md
+      - Play Across the Fretboard: guitar/range.md
+      - Transpose Saved Shapes: guitar/transpose.md
+      - Read and Print Charts: guitar/charts.md
+      - Guitar Troubleshooting: guitar/help.md
   - Harmony Concepts and Color Key: reference/harmony-concepts.md
   - FAQ and Troubleshooting: troubleshooting.md
   - Support: support.md

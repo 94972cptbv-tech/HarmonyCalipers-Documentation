@@ -1,9 +1,9 @@
 # Quick Start
 
-Build your first progression and save it as a song section. **Version 1.2** also provides optional guidance to help you find each action.
+Build your first progression and save it as a song section. **Start creating** can show you where to tap.
 
-!!! info "Version availability"
-    The **Start creating** guide and whole-song transposition are new in version 1.2, now available on the App Store.
+!!! tip "Playing guitar in 1.3?"
+    After validation, [choose and save your first shape](guitar/start.md). If you are using 1.2, you can still [explore tunings in your browser](guides/tuning-explorer.html).
 
 ## 1. Choose a tonal center
 

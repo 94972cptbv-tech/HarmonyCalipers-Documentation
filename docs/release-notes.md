@@ -1,10 +1,20 @@
 # Release Notes
 
-This page documents released versions of Harmony Calipers.
+## Version 1.3 — Preview
+
+These guitar features are coming in 1.3. If you use 1.2, see the previous release below.
+
+- [Find and save a shape for each chord](guitar/shapes.md). Keep different fingerings for repeated chords and restore automatic choices when needed.
+- [Search by difficulty, position, string count, bass and CAGED family](guitar/explore.md). Complete shapes take priority. Alternatives identify the omitted fifth.
+- [Choose from seven tunings](guitar/tunings.md), lower all strings by a half or whole step and set a capo through fret 12. Try [traditional Open C](guides/open-tunings.md).
+- [Follow slash basses](guitar/bass.md) and [transpose saved shapes](guitar/transpose.md) with the option to keep the same strings.
+- [Optimize finger movement](guitar/movement.md) with Balanced, Prefer Easier Shapes or Minimize Finger Movement. Manually selected shapes stay fixed.
+- [Set minimum and maximum physical frets](guitar/range.md) and decide whether open strings may ring. Try the two-guitar call and response.
+- [Read sounding notes](guitar/charts.md) on screen and on printed diagrams. Roots appear in teal and slash basses in gold.
+
+[Start with one chord](guitar/start.md) · [Guitar troubleshooting](guitar/help.md)
 
 ## Version 1.2 — December 2026
-
-**Harmony Calipers 1.2 is now available on the App Store.** Update to version 1.2 to use the features described below.
 
 ### Full-song transposition
 
@@ -24,7 +34,7 @@ This page documents released versions of Harmony Calipers.
 
 ### Notes
 
-Transposed slash-bass chords can be previewed but cannot be saved via the transposition screen until reliable instrument-chart support is available. Saved songs remain local to the device.
+In 1.2, transposed slash-bass chords can be previewed but cannot be saved via the transposition screen. Version 1.3 adds this capability for Guitar. Saved songs remain local to the device.
 
 ## Version 1.1.1 — November 2026
 
@@ -43,7 +53,3 @@ Transposed slash-bass chords can be previewed but cannot be saved via the transp
 ## Version 1.0 — July 2026
 
 Initial release with Harmony Wheel, progression editing, Song Builder, instrument chord charts, and image/PDF export.
-
-## Future work
-
-Possible future features include alternate tunings, alternative voicings, and band-oriented song packs. These are **not current version 1.2 capabilities**.

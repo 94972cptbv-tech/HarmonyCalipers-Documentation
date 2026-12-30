@@ -6,11 +6,14 @@ Harmony Calipers can create shareable progression cards, instrument progression 
 
 | Export | What it contains |
 | --- | --- |
-| Progression Card | Chords, Roman numerals, key/mode, and harmonic analysis |
-| Instrument Sheet | Chord diagrams for a selected progression and instrument |
-| Full Song Chart | Song sections in arrangement order |
-| Full Song + Chord Charts | Song overview and section instrument charts |
-| PDF Song Pack | A printable multi-page document combining sections and charts |
+| Share Card or Printable Analysis Card | Share the progression or review its analysis |
+| Instrument Sheet | Diagrams for one progression |
+| Song Summary | Sections, keys, chords and Roman numerals |
+| Song + Chord Charts | A summary and separate instrument charts |
+| Complete Songbook | One PDF with a summary followed by instrument diagrams |
+| Performance Chart | A large-print PDF with section headings and chords |
+
+For guitar in 1.3, [check the tuning, sounding notes and selected grips before printing](../guitar/charts.md#print-the-part-you-practiced).
 
 ## Modern and Traditional
 

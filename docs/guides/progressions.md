@@ -26,6 +26,8 @@ A chord sequence may use borrowed or chromatic color without being a conventiona
 
 ## Saved Progressions
 
+In 1.3, [choose a separate guitar shape for each step](../guitar/shapes.md), even when a chord repeats. Save after changing the shapes.
+
 Save progressions you want to reuse. You can load them back into Custom Progression, preview them on an instrument, or add them to a song set. Saved progression analysis may be recalculated when loaded.
 
 ## Working with musical uncertainty

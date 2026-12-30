@@ -1,5 +1,7 @@
 # FAQ and Troubleshooting
 
+**Guitar in 1.3** · [Get started](guitar/start.md) · [Fix a search or transposition](guitar/help.md) · [Print your charts](guitar/charts.md)
+
 ## Why does a progression show a purple badge?
 
 Purple identifies **Caliper-derived** harmony: a suggestion based on wheel relationships or harmonic color. It does not represent a literal purple note or key. See [Harmony Concepts](reference/harmony-concepts.md).

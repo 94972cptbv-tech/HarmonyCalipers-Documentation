@@ -2,8 +2,8 @@
 
 **Song Builder** organizes chord progressions into songs. You can work with independent verses, choruses, bridges, and other sections, each with its own tonal center.
 
-!!! info "Version 1.2 — Available Now"
-    Full-song transposition, automatic song-loading synchronization, and guided navigation are new to 1.2. They are available now in Harmony Calipers 1.2.
+!!! tip "Guitar in 1.3"
+    [Save individual shapes](../guitar/shapes.md) for each section. To carry a fingering into another key, [compare Move saved shapes on and off](../guitar/transpose.md).
 
 ## Create an arrangement
 
@@ -20,7 +20,7 @@ The **Song section** selector used for *suggested progressions* is not necessari
 
 A song might follow **Intro → Verse → Chorus → Verse → Bridge → Chorus → Outro**. Reordering changes the section order, not the chord notes.
 
-Use **Use in Instrument View** on a section to jump directly to the instrument viewer and see that section's chord progression. In 1.2, the Harmony Wheel and tonal center also update to the selected section's key. Loading a saved song initially uses the first section's key and progression, without automatically jumping away from Song Builder.
+Tap **Use in Instrument View** (or **Preview** on compact screens) on a section to jump directly to the instrument viewer and see that section's chord progression. In 1.2, the Harmony Wheel and tonal center also update to the selected section's key. Loading a saved song initially uses the first section's key and progression, without automatically jumping away from Song Builder.
 
 ## Transpose a complete song (1.2)
 
@@ -49,7 +49,7 @@ For familiar trailing key labels—such as `— C Major`—the new-song title su
 
 ### Current limitations
 
-- A slash-bass chord may be shown in the preview, but saving a transposition containing slash-bass chords is disabled until the instrument diagrams can represent the requested bass reliably.
+- **Version 1.3** supports saving transposed slash chords on Guitar when playable. Other instruments can block saving. Version 1.2 only previews these transpositions.
 - Unrecognized or unsupported chord symbols may prevent the preview. Review the chord notation before retrying.
 - The transposition preview does not change the main Harmony Wheel until a song is loaded or the active musical context changes.
 

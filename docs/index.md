@@ -4,15 +4,18 @@
 
 Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circle of Fifths-based Harmony Wheel helps you explore chord relationships, build and validate progressions, organize song sections, preview instrument voicings, and export chord charts and PDF song packs.
 
-!!! info "Version 1.2 — Available Now"
-    Version 1.2 adds **full-song transposition** and **contextual songwriting guidance**. Version 1.2 is now live on the App Store. Update Harmony Calipers to explore these new features.
+!!! info "Coming in 1.3 · Guitar"
+    Choose a fingering for each chord, move a part up the neck and print the notes you play. These guides preview version 1.3. Some controls are unavailable in earlier versions.
+
+[Start playing guitar](guitar/start.md){ .md-button .md-button--primary }
+[See what’s new](release-notes.md){ .md-button }
 
 ## Start here
 
 - [Quick Start](quick-start.md) — choose or enter a progression, validate, add a section, and save.
 - [Harmony Wheel](guides/harmony-wheel.md) — explore the Circle of Fifths, calipers, and relationship overlays.
 - [Progressions](guides/progressions.md) — customize and validate chord ideas.
-- [Song Builder](guides/song-builder.md) — arrange sections, save songs, and use full-song transposition in 1.2.
+- [Song Builder](guides/song-builder.md) — arrange sections, save songs, and use full-song transposition.
 - [Instrument Charts](guides/instrument-charts.md) — keyboard, staff, and fretted diagrams.
 - [Open Guitar Tunings](guides/open-tunings.md) — explore capo positions and print a C-to-B chart.
 - [Exports](guides/exports.md) — export chord charts and PDF song packs.
@@ -26,9 +29,9 @@ Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circ
 
 **Arrange:** build a song from Verse, Chorus, Bridge, Intro, Interlude, Break, and Outro sections.
 
-**Transpose (1.2):** preview a different key across *every* song section while preserving chord qualities and relative key changes; save a new version or confirm replacement of the original.
+**Transpose:** preview a different key across *every* song section while preserving chord qualities and relative key changes; save a new version or confirm replacement of the original.
 
-**Find your next step (1.2):** use **Start creating → Show me where** to navigate to and briefly highlight the next suggested action. Guidance is optional and can be reopened from Help / About.
+**Find your next step:** use **Start creating → Show me where** to navigate to and briefly highlight the next suggested action. Guidance is optional and can be reopened from Help / About.
 
 **Play:** inspect chords on Piano, Guitar, Mandolin, Mandola, Banjo, Ukulele, or Baritone Ukulele.
 
@@ -38,8 +41,10 @@ Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circ
 
 Roman numerals describe chord functions in a tonal context; distances on the wheel show another type of relationship. Suggestions are starting points for your musical judgment. See [Harmony Concepts](reference/harmony-concepts.md).
 
-## Screenshots
+## Read a guitar chord at a glance
 
-Real product screenshots will be added after visual and musical accuracy review. No reconstructed interface images are used here.
+![D over F sharp with capo 2 in Open C, showing the sounding notes below the grid](assets/screenshots/slash.jpg){ width="280" }
+
+*The gold F♯ is the bass. The teal Ds are the roots. The 4 means four frets above the capo.* [Try this inversion in Open C](guitar/bass.md).
 
 For assistance, visit [Support](support.md) or [Troubleshooting](troubleshooting.md).
