@@ -43,6 +43,8 @@ Move the same finger from string 5 to string 6 at fret 4. Start the first chord 
 
 With a **capo at fret 12**, the grips and note names stay the same an octave higher. Count from the capo. A 4 now means physical fret 16, and a 0 means the string sounds at the capo.
 
+[Compare easier grips with shorter moves between chords](instrument-charts.md#optimize-finger-movement) using the guitar optimization preferences in the 1.3 development build.
+
 ## Choose a setup in Harmony Calipers 1.3
 
 In the 1.3 development build, open **Guitar voicings**. Choose **Tuning**, then **Tuning adjustment**, then **Capo fret**. Check the six notes under **Before capo**. Tap **Find Chord Shapes**, choose a result for the selected progression step, then save the song set.
