@@ -18,6 +18,18 @@ Start with **Open C** and **As tuned** for traditional [Open C tuning](https://w
 
 Read each grip from string 6 to string 1. X means mute and 0 means open. If you already use Open G, try capo 5. Start on string 5 for C or include string 6 for C/G.
 
+## Play three chords with one finger in Open C
+
+Choose **Open C · As tuned · No capo** (C G C G C E, low to high). Strum all six strings and let the other five ring while you move one finger on **string 3**, the G string nearest the high E.
+
+| Chord | Grip, low to high | String 3 |
+|---|---|---|
+| Cmaj7 | `0 0 0 4 0 0` | Fret 4 · B |
+| C6 | `0 0 0 2 0 0` | Fret 2 · A |
+| C | `0 0 0 0 0 0` | Open · G |
+
+Listen for **B → A → G** over the ringing C major chord. Try it in reverse, too. This works in traditional Open C because string 3 is G. In Open D lowered a whole step, that string is E.
+
 ## Choose a setup in Harmony Calipers 1.3
 
 In the 1.3 development build, open **Guitar voicings**. Choose **Tuning**, then **Tuning adjustment**, then **Capo fret**. Check the six notes under **Before capo**. Tap **Find Chord Shapes**, choose a result for the selected progression step, then save the song set.
