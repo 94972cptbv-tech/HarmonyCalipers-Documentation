@@ -19,7 +19,7 @@ select,button{font:inherit;border:1px solid #50606a;border-radius:10px;color:whi
 <section>
 <div class="controls">
 <label>Starting tuning<select id="preset"></select></label>
-<label>Lower every string<select id="down"><option value="0">No change</option><option value="1">Half step</option><option value="2" selected>Whole step</option></select></label>
+<label>Tuning adjustment<select id="down"><option value="0">As tuned</option><option value="1">Down ½ step</option><option value="2">Down 1 step</option></select></label>
 <label>Capo fret<select id="capo"></select></label>
 </div>
 <div aria-live="polite">
@@ -33,7 +33,8 @@ select,button{font:inherit;border:1px solid #50606a;border-radius:10px;color:whi
 <div id="keys"><label for="key">Sounding chord</label><select id="key"></select></div>
 <h3 id="result"></h3><div id="choices"></div>
 <h2>Two ways to tune to open C</h2>
-<p><strong>C G C E G C</strong> comes from lowering Open D a whole step. Another common tuning, <strong>C G C G C E</strong>, puts different notes on the top three strings. Both sound C major. They need different fingerings.</p>
+<p><strong>Traditional Open C · C G C G C E</strong><br>Choose Open C and As tuned. Play A minor as X 2 0 2 0 0.</p>
+<p><strong>Open D down 1 step · C G C E G C</strong><br>Play A minor as X 2 0 0 2 0. The top three strings differ from traditional Open C. Both examples use no capo.</p>
 <p>Lowering all strings preserves intervals. A capo raises every string one semitone per fret. The small numbers show octaves. This page is a support calculator, and changing it leaves your saved songs untouched.</p>
 </main>
 <script>
@@ -41,7 +42,7 @@ const $=id=>document.getElementById(id);
 const presets=[
  ['Standard',[40,45,50,55,59,64]],['Drop D',[38,45,50,55,59,64]],
  ['DADGAD',[38,45,50,55,57,62]],['Open G',[38,43,50,55,59,62]],
- ['Open D',[38,45,50,54,57,62]],['Half-Step Down',[39,44,49,54,58,63]]];
+ ['Open D',[38,45,50,54,57,62]],['Half-Step Down',[39,44,49,54,58,63]],['Open C',[36,43,48,55,60,64]]];
 const keys='C D♭ D E♭ E F F♯ G A♭ A B♭ B'.split(' ');
 const scale=[0,2,4,5,7,9,11];
 function spelling(root,degree){
@@ -52,28 +53,28 @@ function spelling(root,degree){
 function notes(p,d,c){return presets[p][1].map(n=>n-d+c)}
 function name(p,d,c){
  const a=notes(p,d,c),r=a[p===3?1:0]%12;
- if(p===3||p===4)return keys[r]+' major'+(p===3?' / '+spelling(r,4)+' bass':'');
+ if(p===3||p===4||p===6)return keys[r]+' major'+(p===3?' / '+spelling(r,4)+' bass':'');
  return p===2?keys[r]+'sus4':'Fretted shapes needed for a major triad';
 }
 function draw(id,p,d,c){
  const a=notes(p,d,c),r=a[p===3?1:0]%12;
- const degrees=p===3?[4,0,4,0,2,4]:p===4?[0,4,0,2,4,0]:p===2?[0,4,0,3,4,0]:null;
+ const degrees=p===6?[0,4,0,4,0,2]:p===3?[4,0,4,0,2,4]:p===4?[0,4,0,2,4,0]:p===2?[0,4,0,3,4,0]:null;
  $(id).innerHTML=a.map((n,i)=>{
-  const tone=degrees?spelling(r,degrees[i]):(p===5&&d===0&&c===0?['E♭','A♭','D♭','G♭','B♭','E♭'][i]:keys[n%12]);
+  const tone=degrees?spelling(r,degrees[i]):(n%12===6?'G♭':keys[n%12]);
   return '<span>'+tone+'<sub>'+(Math.floor(n/12)-1)+'</sub></span>';
  }).join('');
 }
 function render(){
  const p=+$('preset').value,d=+$('down').value,c=+$('capo').value;
  $('chord').textContent=name(p,d,c);
- $('description').textContent=p===3?'Mute string 6 to put the root in the bass.':p===4?'Strum all six strings for a major chord with the root in the bass.':p===2?'This suspended chord has a fourth in place of the third.':'Choose shapes for the chords in your song.';
+ $('description').textContent=p===3?'Mute string 6 to put the root in the bass.':(p===4||p===6)?'Strum all six strings for a major chord with the root in the bass.':p===2?'This suspended chord has a fourth in place of the third.':'Choose shapes for the chords in your song.';
  draw('physical',p,d,0);draw('sound',p,d,c);
- $('status').textContent='Use these notes on your guitar. Available app presets depend on your version.';
+ $('status').textContent='Match all six notes to your guitar before using a diagram. The tuning adjustment is relative to the preset.';
 }
 function find(){
  const k=+$('key').value,rows=[];
- for(const p of [4,3])for(let d=0;d<=2;d++)rows.push([p,d,(k-(p===4?2:7)+d+12)%12]);
- $('choices').replaceChildren();$('result').textContent=keys[k]+' major · six options';
+ for(const p of [6,4,3])for(let d=0;d<=2;d++)rows.push([p,d,(k-(p===6?0:p===4?2:7)+d+12)%12]);
+ $('choices').replaceChildren();$('result').textContent=keys[k]+' major · nine options';
  for(const [p,d,c] of rows.sort((a,b)=>a[2]-b[2])){
   const btn=document.createElement('button');
   btn.textContent=presets[p][0]+['',' down ½ step',' down 1 step'][d]+(c?' · Capo '+c:' · No capo');
@@ -84,7 +85,7 @@ function find(){
 presets.forEach(([s],i)=>$('preset').add(new Option(s,i)));
 keys.forEach((s,i)=>$('key').add(new Option(s,i)));
 for(let i=0;i<=12;i++)$('capo').add(new Option(i||'None',i));
-$('preset').value=4;
+$('preset').value=6;
 for(const id of ['preset','down','capo'])$(id).onchange=render;
 $('key').onchange=find;render();find();
 </script></body></html>
