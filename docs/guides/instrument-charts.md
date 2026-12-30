@@ -48,7 +48,33 @@ In the Harmony Calipers 1.3 development build, choose **Guitar** and **Progressi
 
 The search compares recommended fingerings, so it can still suggest a barre in **Prefer Easier Shapes**. It respects the written bass of slash chords and prefers complete voicings. If the available grips require an omitted fifth, the diagram is labeled. To keep a favorite grip, select it manually before optimizing.
 
-You can use any of the seven tunings with a tuning adjustment and capo. To change the setup after applying a preference, remove the optimized shapes, select the new setup and apply again. [Try moving the bass with one finger in Open C](open-tunings.md#move-the-bass-with-one-finger-in-open-c).
+You can use any of the seven tunings with a tuning adjustment and capo. To change the tuning, adjustment or capo after applying a preference, remove the optimized shapes, select the new setup and apply again. [Try moving the bass with one finger in Open C](open-tunings.md#move-the-bass-with-one-finger-in-open-c).
+
+## Maximum Physical Fret
+
+Choose the highest fret where you can comfortably hold a chord. Count from the **nut**, even when you use a capo. New guitar searches and optimizations in the 1.3 development build start at **17**.
+
+If you fingerpick folk or country blues on a 12-fret guitar, try **12** first. On that style of guitar, the neck meets the body at fret 12. There may be more frets over the body, but reaching them while keeping a bass line going can be awkward.
+
+| Limit | When to try it |
+|---|---|
+| 12 | Keep grips near or below the neck joint on a 12-fret guitar. |
+| 14 | Allow two more frets, or stay near the joint on a 14-fret acoustic. |
+| 17 | Start here if you also play a little farther up the neck. |
+| 20, 22 or 24 | Include higher positions if your guitar has those frets and you can reach them comfortably. |
+
+### Set the limit
+
+- **One chord** — Open **Guitar voicings**, choose **Maximum Physical Fret**, then tap **Find Chord Shapes**. The limit also applies to **Explore More Voicings**. Select a grip to apply it.
+- **A progression or section** — Open **Optimize Finger Movement**, choose a limit and tap **Optimize automatic shapes**. To change an active limit, choose another fret and tap **Apply fret limit**. All three preferences respect the limit.
+
+Save your progression or song to keep the selected grips and their limits. Previously saved shapes keep their original range. If a manual grip exceeds the new limit, select a lower grip or raise the limit. If the search cannot cover every chord, your chart stays unchanged.
+
+### Count frets with a capo
+
+With **capo 2** and a limit of **12**, a diagram can show frets up to **10**. The open strings marked **0** sound at the capo. If the capo and limit are both at fret 12, only open and muted strings are available.
+
+For a high-position example, try [Open C](open-tunings.md#move-the-bass-with-one-finger-in-open-c) with capo 12. A **9** on the diagram would mean physical fret **21**. Set the limit to **17** and the highest allowed diagram number is **5**. The chord names and written bass notes stay the same.
 
 ## Reading fretted charts
 
