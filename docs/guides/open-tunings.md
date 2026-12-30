@@ -30,6 +30,19 @@ Choose **Open C · As tuned · No capo** (C G C G C E, low to high). Strum all s
 
 Listen for **B → A → G** over the ringing C major chord. Try it in reverse, too. This works in traditional Open C because string 3 is G. In Open D lowered a whole step, that string is E.
 
+## Move the bass with one finger in Open C
+
+Keep **Open C · As tuned**. Try this without a capo first. A slash tells you which note to play lowest. In **Cmaj7/B**, the B comes from the fifth string, so mute the lower C.
+
+| Chord | Grip, low to high | Notes you hear, low to high |
+|---|---|---|
+| Cmaj7/B | `X 4 0 0 0 0` | B C G C E |
+| C/E | `4 0 0 0 0 0` | E G C G C E |
+
+Move the same finger from string 5 to string 6 at fret 4. Start the first chord on string 5, then strum all six strings for the second. Let strings 4 through 1 ring as the bass moves from **B to E**.
+
+With a **capo at fret 12**, the grips and note names stay the same an octave higher. Count from the capo. A 4 now means physical fret 16, and a 0 means the string sounds at the capo.
+
 ## Choose a setup in Harmony Calipers 1.3
 
 In the 1.3 development build, open **Guitar voicings**. Choose **Tuning**, then **Tuning adjustment**, then **Capo fret**. Check the six notes under **Before capo**. Tap **Find Chord Shapes**, choose a result for the selected progression step, then save the song set.
