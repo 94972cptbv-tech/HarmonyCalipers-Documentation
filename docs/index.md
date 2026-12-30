@@ -4,8 +4,8 @@
 
 Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circle of Fifths-based Harmony Wheel helps you explore chord relationships, build and validate progressions, organize song sections, preview instrument voicings, and export chord charts and PDF song packs.
 
-!!! info "Coming in 1.3 · Guitar"
-    Choose a fingering for each chord, move a part up the neck and print the notes you play. These guides preview version 1.3. Some controls are unavailable in earlier versions.
+!!! info "What's New in 1.3 · Guitar"
+    Choose a fingering for each chord, explore seven tunings, optimize finger movement and print the notes you play. Discover new ways to arrange guitar parts across the fretboard.
 
 [Start playing guitar](guitar/start.md){ .md-button .md-button--primary }
 [See what’s new](release-notes.md){ .md-button }

@@ -1,6 +1,6 @@
 # Getting started with guitar
 
-**Harmony Calipers 1.3 preview** · If you have version 1.2, you can still use the [tuning explorer](../guides/tuning-explorer.html) and [printable capo chart](../guides/Open-Tunings-C-to-B.pdf).
+This guide covers **Harmony Calipers 1.3**. If you use version 1.2, you can still use the [tuning explorer](../guides/tuning-explorer.html) and [printable capo chart](../guides/Open-Tunings-C-to-B.pdf).
 
 ## Try one chord in two places
 

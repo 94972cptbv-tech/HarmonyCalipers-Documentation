@@ -1,8 +1,8 @@
 # Release Notes
 
-## Version 1.3 — Preview
+## Version 1.3
 
-These guitar features are coming in 1.3. If you use 1.2, see the previous release below.
+Version 1.3 adds new ways to choose, save and print guitar fingerings. If you use version 1.2, see the [1.2 release notes](#version-12-december-2026).
 
 - [Find and save a shape for each chord](guitar/shapes.md). Keep different fingerings for repeated chords and restore automatic choices when needed.
 - [Search by difficulty, position, string count, bass and CAGED family](guitar/explore.md). Complete shapes take priority. Alternatives identify the omitted fifth.
