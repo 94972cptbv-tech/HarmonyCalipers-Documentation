@@ -8,10 +8,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
   build:
     runs-on: ubuntu-24.04-arm
@@ -32,6 +28,10 @@ jobs:
 
   deploy:
     needs: build
+    # Build independently, but never interrupt an active Pages publication.
+    concurrency:
+      group: documentation-pages-publish
+      cancel-in-progress: false
     runs-on: ubuntu-24.04-arm
     environment:
       name: github-pages
