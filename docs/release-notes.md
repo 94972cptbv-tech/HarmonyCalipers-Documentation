@@ -10,7 +10,7 @@ Version 1.3 adds new ways to choose, save and print guitar fingerings. If you us
 - [Follow slash basses](guitar/bass.md) and [transpose saved shapes](guitar/transpose.md) with the option to keep the same strings.
 - [Optimize finger movement](guitar/movement.md) with Balanced, Prefer Easier Shapes or Minimize Finger Movement. Manually selected shapes stay fixed.
 - [Set minimum and maximum physical frets](guitar/range.md) and decide whether open strings may ring. Try the two-guitar call and response.
-- [Read sounding notes](guitar/charts.md) on screen and on printed diagrams. Roots appear in teal and slash basses in gold.
+- [See what each string or course plays](guides/instrument-charts.md#reading-fretted-charts) on guitar, mandolin, mandola, banjo, ukulele and baritone ukulele. Sounding notes appear above fret numbers on screen and in exported charts. Teal marks roots and gold marks [guitar slash basses](guitar/charts.md).
 
 [Start with one chord](guitar/start.md) · [Guitar troubleshooting](guitar/help.md)
 

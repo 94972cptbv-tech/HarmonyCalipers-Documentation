@@ -13,6 +13,8 @@ Harmony Calipers can create shareable progression cards, instrument progression 
 | Complete Songbook | One PDF with a summary followed by instrument diagrams |
 | Performance Chart | A large-print PDF with section headings and chords |
 
+On all six fretted instruments, [read the sounding note above each fret number](instrument-charts.md#reading-fretted-charts). The heading shows the tuning. An X marks a mute and teal identifies the root. These labels appear on instrument sheets and the diagram pages of a Complete Songbook.
+
 For guitar in 1.3, [check the tuning, sounding notes and selected grips before printing](../guitar/charts.md#print-the-part-you-practiced).
 
 ## Modern and Traditional

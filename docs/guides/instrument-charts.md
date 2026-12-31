@@ -43,13 +43,35 @@ The correct chord shape depends on **instrument tuning**. The same fret pattern 
 
 [Play a call and response in two registers](../guitar/range.md#using-chord-shapes-to-develop-guitar-solos).
 
-## Reading sounding notes on guitar
-
-[Read notes, fret numbers and slash basses on screen or paper](../guitar/charts.md).
-
 ## Reading fretted charts
 
-An **X** marks a muted string, **O** an open string, and a filled dot a fretted position. A label such as **3fr** indicates the diagram begins above the first fret. Confirm the string labels and sounding chord before playing unfamiliar shapes.
+In version 1.3, the **tuning** above the chart tells you how to tune the open strings. The **note above each fret number** tells you what will sound when you play that shape. Read down one column at a time. On mandolin and mandola, each column represents a pair of strings played together, called a course.
+
+- **O** above the grid and **0** below it mean play the string open.
+- **X** means skip or mute the string. It contributes no note.
+- A **black dot** shows where to press. A number inside the dot suggests a finger. The number below the note is the fret. A label such as **3fr** means the grid starts at fret 3.
+- **Teal** marks each occurrence of the chord root. A rootless shape has no teal note. On [guitar slash chords](../guitar/bass.md), gold identifies the string playing the requested bass.
+
+### Try the same shape on two instruments
+
+Play **0 0 0 3** on a standard ukulele. The last string moves from A to C, giving you a C major chord. Move that shape to a baritone ukulele and the last string moves from E to G. You now have G major. The chart keeps both occurrences of the root so you can see where the sound is doubled.
+
+These examples use standard tunings with no capo. Your selected voicing may use different frets.
+
+| Instrument | Tuning in chart order | Chord | Frets | Sounding notes |
+| --- | --- | --- | --- | --- |
+| Guitar | E A D G B E | C | X 3 2 0 1 0 | X **C** E G **C** E |
+| Mandolin | G D A E | C | 0 2 3 0 | G E **C** E |
+| Mandola | C G D A | F | 0 2 3 0 | C A **F** A |
+| Five-string banjo | g D G B D | Am | X 2 2 1 2 | X E **A** C E |
+| Ukulele | g C E A | C | 0 0 0 3 | G **C** E **C** |
+| Baritone ukulele | D G B E | G | 0 0 0 3 | D **G** B **G** |
+
+Bold letters in the table mark roots. Lowercase **g** in the tuning identifies the high string. On banjo, count frets on the short fifth string from its own nut. The first column on banjo and standard ukulele can sound higher than the next one.
+
+On guitar with a capo, count frets from the capo. The notes already include its effect. [See a worked example with a capo and a slash bass](../guitar/charts.md).
+
+VoiceOver announces the string or course number, the note and its role when applicable, and whether the position is open, fretted or muted. The same note and fret rows appear on exported instrument sheets and songbook chord pages.
 
 ## Chart availability
 

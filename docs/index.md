@@ -10,6 +10,8 @@ Harmony Calipers is a visual songwriting companion for iPhone and iPad. Its Circ
 [Start playing guitar](guitar/start.md){ .md-button .md-button--primary }
 [See what’s new](release-notes.md){ .md-button }
 
+[Read the notes on all six fretted instruments](guides/instrument-charts.md#reading-fretted-charts) and compare the same shape on ukulele and baritone ukulele.
+
 ## Start here
 
 - [Quick Start](quick-start.md) — choose or enter a progression, validate, add a section, and save.
